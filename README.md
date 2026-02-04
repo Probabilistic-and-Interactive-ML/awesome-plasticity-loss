@@ -150,6 +150,9 @@ Proposed activation functions that mitigate plasticity loss.
 - Plastic Learning with Deep Fourier Features.
   [[pdf]](http://arxiv.org/pdf/2410.20634)
   - Alex Lewandowski, Dale Schuurmans, Marlos C. Machado.
+- Activation by Interval-wise Dropout: A Simple Way to Prevent Neural Networks from Plasticity Loss.
+  [[pdf]](https://proceedings.mlr.press/v267/park25b.html)
+  - Sangyeon Park, Isaac Han, Seungwon Oh, Kyungjoong Kim. *ICML 2025*
 
 ## Categorical Losses
 
